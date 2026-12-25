@@ -70,6 +70,10 @@ Pricing is set by the Actor on Apify and can change: see the [pricing page](http
 
 Importable n8n workflow: [n8n/tech-stack-detector-n8n.json](n8n/tech-stack-detector-n8n.json). It calls the public paid Apify Actor [xsi/tech-stack-detector](https://apify.com/xsi/tech-stack-detector) at `https://api.apify.com/v2/acts/xsi~tech-stack-detector/run-sync-get-dataset-items` with a `maxTotalChargeUsd` cap. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. This file is not an n8n library listing.
 
+## Make blueprint
+
+Importable Make blueprint: [make/tech-stack-detector-make.json](make/tech-stack-detector-make.json). In the Make Scenario Builder, open the three dots menu, choose Import blueprint, and select this file. It uses the Make HTTP module to call the public paid Apify Actor [xsi/tech-stack-detector](https://apify.com/xsi/tech-stack-detector) at `https://api.apify.com/v2/acts/xsi~tech-stack-detector/run-sync-get-dataset-items` with `maxTotalChargeUsd=1`. Replace `YOUR_APIFY_TOKEN` in the Authorization header with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.
+
 ## License
 
 MIT
